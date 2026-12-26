@@ -14,7 +14,7 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const Database = require('better-sqlite3');
 const { Server: SocketIOServer } = require('socket.io');
-require('./backend/keepalive.cjs');
+require('./keepalive.cjs');
 
 const PORT = process.env.PORT || 3000;
 const JWT_SECRET = process.env.JWT_SECRET || 'vvechat-dev-secret-change-me';
